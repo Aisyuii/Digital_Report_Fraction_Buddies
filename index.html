@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRACTION BUDDIES | Fraction Buddies</title>
+<meta name="description" content="Fraction Buddies: an interactive 2D story-based mathematics game that helps students learn and understand fractions.">
+<script>try{var t=localStorage.getItem('fb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header class="hdr"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Fraction Buddies home"><i data-sprite="shield" data-s="2"></i><span>FRACTION BUDDIES</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="index.html" aria-current="page">HOME</a><a href="about.html">ABOUT US</a><a href="goals.html">OUR GOALS</a><a href="originality.html">ORIGINALITY</a><a href="copyright.html">COPYRIGHT</a><a href="system.html">SYSTEM</a></nav>
+  <button class="icon-btn tog" id="music" type="button" aria-label="Turn background music on or off" aria-pressed="true" title="Music"><i data-sprite="note" data-s="3"></i></button>
+  <button class="icon-btn tog" id="sfx" type="button" aria-label="Turn sound effects on or off" aria-pressed="true" title="Sound effects"><i data-sprite="speaker" data-s="3"></i></button>
+  <button class="icon-btn" id="theme" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="moon" data-sprite="moon" data-s="3"></i><i class="sun" data-sprite="sun" data-s="3"></i></button>
+  <button class="icon-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</div></header>
+<main>
+<section class="hero" id="top" aria-label="Fraction Buddies hero">
+  <canvas id="scene" class="px" aria-hidden="true"></canvas>
+  <div class="hero-sky" aria-hidden="true"><i class="cloud" data-sprite="cloud" data-s="5" style="top:30%"></i><i class="cloud" data-sprite="cloud" data-s="4"></i><i class="cloud" data-sprite="cloud" data-s="6"></i></div>
+  <div class="hero-ui"><h1 class="title big" data-text="FRACTION BUDDIES">FRACTION BUDDIES</h1>
+    <div class="play-wrap"><!-- PLAY LINK: change the href below when the real game is ready --><a class="btn play" id="play" href="https://fractionbuddies.itch.io/fract-world">PLAY</a></div>
+    <p class="tag-panel">Embark on an exciting adventure where mathematics becomes your greatest weapon! Solve fraction challenges, defeat monsters and unlock your path to victory.</p>
+    <div class="cta"><a class="btn" href="#learn">WHAT WILL YOU LEARN?</a><a class="btn alt" href="#battle">PRACTICE BATTLE</a></div></div>
+  <div class="actor warrior" aria-hidden="true"><i data-sprite="warrior" data-s="5"></i><i class="glint" data-sprite="star4" data-s="4" style="left:86%;top:0"></i></div>
+  <i class="actor hop" data-sprite="slime" data-s="5" data-c="green" style="right:12%;bottom:4%"></i>
+  <i class="actor hop" data-sprite="slime" data-s="4" data-c="pink" style="right:27%;bottom:2%;animation-delay:-.5s"></i>
+  <i class="actor hop" data-sprite="slime" data-s="3" data-c="violet" style="right:3%;bottom:9%;animation-delay:-.9s"></i>
+  <span class="actor px-chest" style="left:34%;bottom:3%" aria-hidden="true"><i data-sprite="chest" data-s="4"></i><i class="glint" data-sprite="star4" data-s="3"></i></span>
+  <i class="actor fl" data-sprite="crown" data-s="5" style="left:8%;top:17%"></i><i class="actor fl2" data-sprite="gem" data-s="4" style="left:21%;top:52%"></i><i class="actor fl" data-sprite="gem" data-s="3" style="right:19%;top:50%"></i>
+  <span class="actor fcoin fl2" style="left:7%;top:44%" aria-hidden="true">1/2</span><span class="actor fcoin fl" style="right:8%;top:38%" aria-hidden="true">3/4</span><span class="actor fcoin fl2" style="left:60%;top:56%" aria-hidden="true">2/3</span>
+</section>
+<div class="wipe" style="--c:var(--violet)" aria-hidden="true"></div>
+<section class="sec wrap" id="about"><h2 class="h2">What Is Our Project About?</h2>
+  <div class="grid g2"><article class="card a1"><p class="lead" style="margin:0">Our project is an interactive 2D story-based mathematics game designed to help students learn and understand fractions.</p></article>
+  <article class="card a3"><i class="fl" data-sprite="book" data-s="4" style="float:right;margin:0 0 8px 12px"></i><p style="margin:0">Through an exciting adventure, players must solve fraction questions, overcome challenges and defeat monsters to achieve victory! Embark on an exciting adventure where mathematics becomes your greatest weapon! Solve fraction challenges, defeat monsters and unlock your path to victory.</p></article></div></section>
+<div class="wipe" style="--c:var(--sky)" aria-hidden="true"></div>
+<section class="sec wrap" id="learn"><h2 class="h2">What Will You Learn?</h2><div class="grid g5"><article class="card a1"><div class="ico"><i class="fl2" data-sprite="star4" data-s="4"></i></div><span class="tag">LEVEL 1</span><ul><li>Addition and subtraction of fraction (TRUE/FALSE)</li></ul></article><article class="card a2"><div class="ico"><i class="fl" data-sprite="gem" data-s="4"></i></div><span class="tag">LEVEL 2</span><ul><li>Addition and subtraction</li><li>Comparing fractions</li><li>Simplifying fractions</li></ul></article><article class="card a3"><div class="ico"><i class="fl2" data-sprite="sword" data-s="4"></i></div><span class="tag">LEVEL 3</span><ul><li>Multiplying fractions</li></ul></article><article class="card a4"><div class="ico"><i class="fl" data-sprite="shield" data-s="4"></i></div><span class="tag">LEVEL 4</span><ul><li>Dividing fractions</li></ul></article><article class="card a5"><div class="ico"><i class="fl2" data-sprite="crown" data-s="4"></i></div><span class="tag">LEVEL 5</span><ul><li>Addition, subtraction, multiplication and divisions of fractions</li><li>Fill in the blank</li></ul></article></div></section>
+<section class="sec wrap" id="battle"><h2 class="h2">Practice Battle</h2>
+  <div class="card battle" id="battle-box"><div class="b-hud"><div class="hearts" id="hearts"></div><span id="round">ROUND 1</span><div class="b-hp" aria-label="Slime health"><i id="foehp"></i></div></div>
+  <div class="b-stage" aria-hidden="true"><div class="b-me" id="me"></div><div class="b-fx" id="fx"></div><div class="b-foe" id="foe"></div></div>
+  <p class="b-q" id="q"></p><div class="b-opts" id="opts"></div><p class="b-msg" id="msg" role="status" aria-live="polite"></p><button class="btn" id="again" type="button" hidden>PLAY AGAIN</button></div></section>
+<div class="wipe" style="--c:var(--pink)" aria-hidden="true"></div>
+<section class="sec wrap" id="how"><h2 class="h2">How To Play</h2><div class="grid g4"><article class="card a1"><span class="num">1</span><p>Read the fraction question.</p></article><article class="card a2"><span class="num">2</span><p>Choose or enter the correct answer.</p></article><article class="card a3"><span class="num">3</span><p>Defeat the monster by solving the challenges.</p></article><article class="card a4"><span class="num">4</span><p>Complete all levels to achieve victory!</p></article></div></section>
+<section class="sec wrap" id="mission"><h2 class="h2">Our Mission</h2><article class="card mission a5"><i class="fl" data-sprite="banner" data-s="4" style="position:absolute;left:18px;top:14px"></i><i class="fl2" data-sprite="banner" data-s="4" style="position:absolute;right:18px;top:14px"></i><p style="margin:0 60px">“We believe learning mathematics should be an adventure, not a challenge to fear. Our goal is to make understanding fractions easier, more enjoyable and accessible through interactive learning.”</p></article></section>
+</main>
+<footer class="ftr"><div class="wrap"><p>FRACTION BUDDIES</p><nav aria-label="Footer" style="display:flex;gap:16px;flex-wrap:wrap"><a href="index.html">HOME</a><a href="about.html">ABOUT US</a><a href="goals.html">OUR GOALS</a><a href="originality.html">ORIGINALITY</a><a href="copyright.html">COPYRIGHT</a><a href="system.html">SYSTEM</a></nav></div></footer>
+<script src="js/sprites.js"></script><script src="js/content.js"></script><script src="js/audio.js"></script><script src="js/main.js"></script>
+</body></html>
